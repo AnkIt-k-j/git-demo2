@@ -1,2 +1,4 @@
 this is first line in file1
-2nd line added on local desktop in branch 3.
+second line added on remote github.com
+
+2nd line added on local desktop in branch 3.Moved it to line3 because it was added later than the prev edit.
